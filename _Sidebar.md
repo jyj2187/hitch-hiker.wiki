@@ -8,6 +8,7 @@
 ### Software Requirements
 - [Service Requirements](https://github.com/jyj2187/hitch-hiker/wiki/Service-Requirements)
 - [Tecnologies Used](https://github.com/jyj2187/hitch-hiker/wiki/Technologies-Used)
+- [AWS Architecture](https://github.com/jyj2187/hitch-hiker/wiki/AWS-Architecture)
 - [Design & Figma](https://github.com/jyj2187/hitch-hiker/wiki/Design-&-Figma)
 - [ERD](https://github.com/jyj2187/hitch-hiker/wiki/ERD)
 - [API Document](https://github.com/jyj2187/hitch-hiker/wiki/API-Document)
